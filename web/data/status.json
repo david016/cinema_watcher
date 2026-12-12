@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T14:20:38+00:00",
+  "generated_at": "2026-12-12T07:29:22+00:00",
   "ok": true,
   "error": null,
-  "last_ok_at": "2026-12-11T14:20:38+00:00",
+  "last_ok_at": "2026-12-12T07:29:22+00:00",
   "config": {
     "cinema_id": "1052",
     "attr": "70-mm",
@@ -10,56 +10,26 @@
     "days_ahead": 60
   },
   "totals": {
-    "screenings": 6,
-    "free_bookable": 1609,
+    "screenings": 4,
+    "free_bookable": 967,
     "sold_out": 0,
     "wheelchair_only": 0
   },
   "screenings": [
     {
       "film": "Odyssea",
-      "date": "2026-12-11",
-      "time": "16:20",
-      "auditorium": "IMAX VOLVO",
-      "sold_out": false,
-      "availability_ratio": 0.7922,
-      "free_seats": 304,
-      "free_bookable": 298,
-      "wheelchair_seats": 6,
-      "capacity": 384,
-      "booking_link": "https://www.cinemacity.cz/cz/booking-router/launch/295790?lang=cs",
-      "event_id": "295790",
-      "seats": "298 bežných voľných z 384 (+6 pre vozík)"
-    },
-    {
-      "film": "Odyssea",
-      "date": "2026-12-11",
-      "time": "20:00",
-      "auditorium": "IMAX VOLVO",
-      "sold_out": false,
-      "availability_ratio": 0.6753,
-      "free_seats": 259,
-      "free_bookable": 253,
-      "wheelchair_seats": 6,
-      "capacity": 384,
-      "booking_link": "https://www.cinemacity.cz/cz/booking-router/launch/295791?lang=cs",
-      "event_id": "295791",
-      "seats": "253 bežných voľných z 384 (+6 pre vozík)"
-    },
-    {
-      "film": "Odyssea",
       "date": "2026-12-12",
       "time": "16:20",
       "auditorium": "IMAX VOLVO",
       "sold_out": false,
-      "availability_ratio": 0.6364,
-      "free_seats": 244,
-      "free_bookable": 238,
+      "availability_ratio": 0.5481,
+      "free_seats": 210,
+      "free_bookable": 204,
       "wheelchair_seats": 6,
       "capacity": 384,
       "booking_link": "https://www.cinemacity.cz/cz/booking-router/launch/295792?lang=cs",
       "event_id": "295792",
-      "seats": "238 bežných voľných z 384 (+6 pre vozík)"
+      "seats": "204 bežných voľných z 384 (+6 pre vozík)"
     },
     {
       "film": "Odyssea",
@@ -67,14 +37,14 @@
       "time": "20:00",
       "auditorium": "IMAX VOLVO",
       "sold_out": false,
-      "availability_ratio": 0.7039,
-      "free_seats": 270,
-      "free_bookable": 264,
+      "availability_ratio": 0.639,
+      "free_seats": 245,
+      "free_bookable": 239,
       "wheelchair_seats": 6,
       "capacity": 384,
       "booking_link": "https://www.cinemacity.cz/cz/booking-router/launch/295794?lang=cs",
       "event_id": "295794",
-      "seats": "264 bežných voľných z 384 (+6 pre vozík)"
+      "seats": "239 bežných voľných z 384 (+6 pre vozík)"
     },
     {
       "film": "Odyssea",
@@ -82,14 +52,14 @@
       "time": "16:20",
       "auditorium": "IMAX VOLVO",
       "sold_out": false,
-      "availability_ratio": 0.6909,
-      "free_seats": 265,
-      "free_bookable": 259,
+      "availability_ratio": 0.6494,
+      "free_seats": 249,
+      "free_bookable": 243,
       "wheelchair_seats": 6,
       "capacity": 384,
       "booking_link": "https://www.cinemacity.cz/cz/booking-router/launch/295793?lang=cs",
       "event_id": "295793",
-      "seats": "259 bežných voľných z 384 (+6 pre vozík)"
+      "seats": "243 bežných voľných z 384 (+6 pre vozík)"
     },
     {
       "film": "Odyssea",
@@ -97,19 +67,73 @@
       "time": "20:00",
       "auditorium": "IMAX VOLVO",
       "sold_out": false,
-      "availability_ratio": 0.7896,
-      "free_seats": 303,
-      "free_bookable": 297,
+      "availability_ratio": 0.7481,
+      "free_seats": 287,
+      "free_bookable": 281,
       "wheelchair_seats": 6,
       "capacity": 384,
       "booking_link": "https://www.cinemacity.cz/cz/booking-router/launch/295795?lang=cs",
       "event_id": "295795",
-      "seats": "297 bežných voľných z 384 (+6 pre vozík)"
+      "seats": "281 bežných voľných z 384 (+6 pre vozík)"
     }
   ],
-  "changes": [],
-  "last_change_at": "2026-12-09T02:21:47+00:00",
+  "changes": [
+    {
+      "kind": "removed",
+      "text": "❌ ZRUŠENÝ TERMÍN: Odyssea — 2026-12-11 16:20 (sála IMAX VOLVO)",
+      "event_id": "295790",
+      "film": "Odyssea",
+      "date": "2026-12-11",
+      "time": "16:20",
+      "auditorium": "IMAX VOLVO",
+      "seats": "298 bežných voľných z 384 (+6 pre vozík)",
+      "free_bookable": 298,
+      "booking_link": "https://www.cinemacity.cz/cz/booking-router/launch/295790?lang=cs"
+    },
+    {
+      "kind": "removed",
+      "text": "❌ ZRUŠENÝ TERMÍN: Odyssea — 2026-12-11 20:00 (sála IMAX VOLVO)",
+      "event_id": "295791",
+      "film": "Odyssea",
+      "date": "2026-12-11",
+      "time": "20:00",
+      "auditorium": "IMAX VOLVO",
+      "seats": "253 bežných voľných z 384 (+6 pre vozík)",
+      "free_bookable": 253,
+      "booking_link": "https://www.cinemacity.cz/cz/booking-router/launch/295791?lang=cs"
+    }
+  ],
+  "last_change_at": "2026-12-12T07:29:22+00:00",
   "history": [
+    {
+      "at": "2026-12-12T07:29:22+00:00",
+      "changes": [
+        {
+          "kind": "removed",
+          "text": "❌ ZRUŠENÝ TERMÍN: Odyssea — 2026-12-11 16:20 (sála IMAX VOLVO)",
+          "event_id": "295790",
+          "film": "Odyssea",
+          "date": "2026-12-11",
+          "time": "16:20",
+          "auditorium": "IMAX VOLVO",
+          "seats": "298 bežných voľných z 384 (+6 pre vozík)",
+          "free_bookable": 298,
+          "booking_link": "https://www.cinemacity.cz/cz/booking-router/launch/295790?lang=cs"
+        },
+        {
+          "kind": "removed",
+          "text": "❌ ZRUŠENÝ TERMÍN: Odyssea — 2026-12-11 20:00 (sála IMAX VOLVO)",
+          "event_id": "295791",
+          "film": "Odyssea",
+          "date": "2026-12-11",
+          "time": "20:00",
+          "auditorium": "IMAX VOLVO",
+          "seats": "253 bežných voľných z 384 (+6 pre vozík)",
+          "free_bookable": 253,
+          "booking_link": "https://www.cinemacity.cz/cz/booking-router/launch/295791?lang=cs"
+        }
+      ]
+    },
     {
       "at": "2026-12-09T02:21:47+00:00",
       "changes": [
@@ -1516,25 +1540,6 @@
           "seats": "324 bežných voľných z 384 (+6 pre vozík)",
           "free_bookable": 324,
           "booking_link": "https://www.cinemacity.cz/cz/booking-router/launch/269272?lang=cs"
-        }
-      ]
-    },
-    {
-      "at": "2026-10-20T04:11:36+00:00",
-      "changes": [
-        {
-          "kind": "more",
-          "text": "🎟️ PRIBUDLI VOĽNÉ MIESTA (+1): Odyssea — 2026-10-20 14:00 (sála IMAX VOLVO, 214 -> 215 voľných) -> https://www.cinemacity.cz/cz/booking-router/launch/264432?lang=cs",
-          "event_id": "264432",
-          "film": "Odyssea",
-          "date": "2026-10-20",
-          "time": "14:00",
-          "auditorium": "IMAX VOLVO",
-          "seats": "215 bežných voľných z 384 (+6 pre vozík)",
-          "free_bookable": 215,
-          "booking_link": "https://www.cinemacity.cz/cz/booking-router/launch/264432?lang=cs",
-          "delta": 1,
-          "free_before": 214
         }
       ]
     }
